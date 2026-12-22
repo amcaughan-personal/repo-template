@@ -1,4 +1,15 @@
+# Generated files, and private or very large ones
+out/
+private/
+# Credentials
 .env
+.env.*
+!.env.example
+
+# Tool clutter
+.venv/
+node_modules/
+__pycache__/
 .DS_Store
 .idea/
 .vscode/

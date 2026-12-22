@@ -1,3 +1,0 @@
-# Docker builds use the repo root as context only to reach .tool-versions (see .devcontainer).
-*
-!.tool-versions

@@ -4,19 +4,12 @@ One or two sentences: what this is, and why it exists.
 
 ## Usage
 
+How to run it.
+
 ## Development
 
-## Development environment
+Run `pre-commit install` once after cloning, so every commit is checked for leaked secrets.
+Pull requests also run the org's shared security scan: secrets (gitleaks), vulnerable
+dependencies (Trivy) and workflow errors (actionlint).
 
-Open the repo in its dev container (VS Code: *Reopen in Container*). It's the org's base
-image (Ubuntu, AWS CLI, [mise](https://mise.jdx.dev)) plus the tools listed in
-`.tool-versions`; add tools there as the repo needs them. Python projects also set
-`.python-version`.
-
-## Checks
-
-Every pull request runs the org's shared security scan: leaked secrets (gitleaks),
-vulnerable dependencies (Trivy), workflow problems (actionlint) and infrastructure
-misconfigurations such as in the dev container's Dockerfile (Checkov).
-
-`pre-commit install` adds the same secret check to every local commit.
+AI agents get their instructions from [AGENTS.md](AGENTS.md).
