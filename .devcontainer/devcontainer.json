@@ -8,12 +8,10 @@
   "remoteUser": "dev",
   "workspaceFolder": "/workspace",
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
-  "mounts": [
-    "source=${localEnv:HOME}/.aws,target=/home/dev/.aws,type=bind"
-  ],
-  "remoteEnv": {
-    "AWS_PROFILE": "default"
-  },
+  // Uncomment if this project needs AWS. Everything in the container, AI agents included,
+  // can then use your AWS credentials.
+  // "mounts": ["source=${localEnv:HOME}/.aws,target=/home/dev/.aws,type=bind"],
+  // "remoteEnv": { "AWS_PROFILE": "default" },
   "customizations": {
     "vscode": {
       "extensions": []
